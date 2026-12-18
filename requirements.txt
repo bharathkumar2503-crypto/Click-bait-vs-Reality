@@ -1,0 +1,9 @@
+streamlit>=1.40,<2
+torch>=2.2
+transformers>=4.46,<5
+sentence-transformers>=3,<6
+accelerate>=1,<2
+trafilatura>=1.12
+numpy>=1.26
+sentencepiece>=0.2
+protobuf>=4.25
